@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Hongxin Jiang"
-description              : "Researcher in privacy-preserving machine learning, homomorphic encryption, and privacy computing."
+description              : "M.Sc. student in Computer Science and Technology at Jinan University. Research in privacy-preserving machine learning, homomorphic encryption, and privacy computing."
 repository               : "Hongxin-Jiang/Hongxin-Jiang.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,9 +23,9 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Hongxin Jiang"
   avatar           : "images/android-chrome-512x512.png"
-  bio              : "Privacy Computing Researcher"
-  location         : "China"
-  employer         :
+  bio              : "M.Sc. Student in CS"
+  location         : "Jinan, China"
+  employer         : "Jinan University (济南大学)"
   pubmed           :
   googlescholar    : # e.g. "https://scholar.google.com/citations?user=YOUR_GOOGLE_SCHOLAR_ID"
   email            : "hongxinjiangcs@gmail.com"
